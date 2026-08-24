@@ -9,3 +9,6 @@ local.properties
 captures/
 .externalNativeBuild/
 .cxx/
+
+# Kotlin JS 工具残留
+kotlin-js-store/
